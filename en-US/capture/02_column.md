@@ -37,12 +37,12 @@ The unique integer ID number is automatically generated according to the order i
 ### Name
 
 The last segment of the request URL path, which corresponds to a regular `GET` request, is usually the file name. For example, the name of the following request is `logo.svg`.
-> https://reqable.com/en-US/img/logo.svg
+> https://reqable.com/img/logo.svg
 
 ### Path
 
 The path of the request URL. For example, the path of the following request is `/en-US/img/logo.svg`.
-> https://reqable.com/en-US/img/logo.svg
+> https://reqable.com/img/logo.svg
 
 ### URL
 
