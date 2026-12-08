@@ -4,6 +4,28 @@ sidebar_position: 0
 
 # Windows
 
+## v3.3.19 <small><small>*2026-12-09*</small></small>
+- 💪 [OPT] Prefer connecting to IPv4 addresses over IPv6 when capturing traffic.
+- 🐞 [FIX] A bug where the history in the URL input field could not be deleted.
+- 🐞 [FIX] A bug where certain clients using HTTP2 might get stuck at 64k during the response.
+- 🐞 [FIX] A bug where rewriting, breakpoints, and scripts might cause HTTP2 requests to encounter PROTOCOL_ERROR.
+
+## v3.3.18 <small><small>*2026-12-07*</small></small>
+- 💪 [OPT] Support inheriting from the collection when the built-in request header is empty.
+- 💪 [OPT] Adjusted the maximum display width for environment variables on the home page.
+- 🐞 [FIX] A bug where the encoding for empty request and response bodies would not take effect.
+- 🐞 [FIX] A bug where HTTP2 Trailers might not be handled correctly.
+
+## v3.3.17 <small><small>*2026-12-01*</small></small>
+- 💪 [OPT] Editable lists now support dragging column headers to reorder.
+- 💪 [OPT] Support syntax highlighting for application/yaml type text.
+- 💪 [OPT] Support opening Chrome, Firefox, and Electron applications from the file menu and automatically configuring the capture environment.
+- 💪 [OPT] Hovering over the server address will display IP query information.
+- 💪 [OPT] Notifications for clearing history will no longer be displayed after deletion.
+- 💪 [OPT] Added an option to create gRPC requests in the file menu.
+- 🐞 [FIX] A bug where HTTP2 frame priority handling errors would cause PROTOCOL_ERROR.
+- 🐞 [FIX] A bug where the notification list might not expand on the first click.
+
 ## v3.3.15 <small><small>*2026-11-24*</small></small>
 - 💪 [OPT] Added preview mode in the traffic list.
 - 🐞 [FIX] A bug where zstd codec would cause memory leaks.

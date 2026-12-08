@@ -4,6 +4,26 @@ sidebar_position: 4
 
 # Android
 
+## v3.3.19 <small><small>*2026-12-09*</small></small>
+- 💪 [OPT] Prefer connecting to IPv4 addresses over IPv6 when capturing traffic.
+- 🐞 [FIX] A bug where the history in the URL input field could not be deleted.
+- 🐞 [FIX] A bug where certain clients using HTTP2 might get stuck at 64k during the response.
+
+## v3.3.18 <small><small>*2026-12-07*</small></small>
+- 💪 [OPT] Support inheriting from the collection when the built-in request header is empty.
+- 🐞 [FIX] A bug where the encoding for empty request and response bodies would not take effect.
+- 🐞 [FIX] A bug where HTTP2 Trailers might not be handled correctly.
+
+## v3.3.17 <small><small>*2026-12-01*</small></small>
+- 💪 [OPT] Editable lists now support dragging column headers to reorder.
+- 💪 [OPT] Support syntax highlighting for application/yaml type text.
+- 💪 [OPT] Support dumping app information in non-enhanced mode.
+- 🐞 [FIX] A bug where HTTP2 frame priority handling errors would cause PROTOCOL_ERROR.
+
+## v3.3.16 <small><small>*2026-11-26*</small></small>
+- 💪 [OPT] Support adding specified captured data to other tabs.
+- 💪 [OPT] Support adding capture history to specified tabs.
+
 ## v3.3.15 <small><small>*2026-11-24*</small></small>
 - 💪 [OPT] Added preview mode in the traffic list.
 - 💪 [OPT] Automatically switch to the last viewed tab when viewing capture details.
