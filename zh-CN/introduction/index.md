@@ -29,10 +29,11 @@ Reqable采用经典的MITM（中间人）方式对HTTP请求进行抓包，在�
 ### 1.1 协议支持
 
 - 支持 `HTTP/1.x` 和 `HTTP2`，`HTTP3(QUIC)` 暂不支持。
-- 支持 `TLSv1.1` 、`TLSv1.2` 和 `TLSv1.3`，国密暂不支持。
+- 支持 `TLSv1.2` 和 `TLSv1.3`，国密暂不支持。
 - 支持 `HTTP` 、`HTTPS` 、`Socks4` 、`Socks4a` 和 `Socks5` 代理协议。
 - 支持 `WebSocket`（基于 `HTTP 1.1` 升级）协议。
 - 支持 `Server-Sent Events(SSE)` 协议。
+- 支持 `gRPC` 协议。
 - 支持 `IPv4` 和 `IPv6` 地址。
 
 ### 1.2 证书安装
@@ -54,6 +55,7 @@ Reqable可以编辑、发送和管理REST API请求，支持API集合、环境�
 - 支持 `HTTP/1.1` 、`HTTP2` 和 `HTTP3(QUIC)` 协议。
 - 支持 `WebSocket`（基于 `HTTP 1.1` 升级）协议。
 - 支持 `Server-Sent Events(SSE)` 协议。
+- 支持 `gRPC` 协议。
 - 支持 `IPv4` 和 `IPv6` 地址。
 
 ### 2.2 API集合
@@ -67,3 +69,7 @@ Reqable支持导入 `Postman` 、`Swagger` 、`Insomnia` 、`Hoppscotch` 、`Api
 #### 2.3 功能特性
 
 有关API测试的各项功能，请阅读文档[API测试](../rest)。
+
+## 3. MCP {#mcp}
+
+Reqable提供内置MCP服务器，允许AI助手直接操作Reqable进行API调试和测试，有关MCP的配置和使用，请阅读[MCP服务器](../mcp)。

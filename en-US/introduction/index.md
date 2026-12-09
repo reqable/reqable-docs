@@ -25,10 +25,11 @@ To prevent abuse, the Reqable mobile app does not provide debugging-related feat
 ### 1.1 Protocol Support
 
 - Supports `HTTP/1.x` and `HTTP/2`. `HTTP/3 (QUIC)` is not yet supported.
-- Supports `TLSv1.1`, `TLSv1.2`, and `TLSv1.3`.
+- Supports `TLSv1.2`, and `TLSv1.3`.
 - Supports `HTTP`, `HTTPS`, `Socks4`, `Socks4a`, and `Socks5` proxy protocols.
 - Supports `WebSocket` (upgraded from `HTTP/1.1`).
 - Supports `Server-Sent Events (SSE)`.
+- Supports `gRPC`.
 - Supports `IPv4` and `IPv6` addresses.
 
 ### 1.2 Certificate Installation
@@ -50,6 +51,7 @@ Reqable can edit, send, and manage REST API requests. It also supports features 
 - Supports `HTTP/1.1`, `HTTP/2`, and `HTTP/3 (QUIC)`.
 - Supports `WebSocket` (upgraded from `HTTP/1.1`).
 - Supports `Server-Sent Events (SSE)`.
+- Supports `gRPC`.
 - Supports `IPv4` and `IPv6` addresses.
 
 ### 2.2 API Collections
@@ -63,3 +65,7 @@ For more about using API collections, see [API Collection](../rest/collection).
 ### 2.3 Features
 
 For the full set of API testing capabilities, see [API Testing](../rest).
+
+## 3. MCP {#mcp}
+
+Reqable provides a built-in MCP server that allows AI assistants to use Reqable directly for API debugging and testing. For configuration and usage instructions, see [MCP Server](../mcp).
