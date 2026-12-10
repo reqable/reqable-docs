@@ -10,7 +10,7 @@ https://github.com/reqable/python-scripting-api
 
 :::tip
 
-- 从v2.28.0版本开始，所有类名移除了`Capture`前缀。
+- 从v2.28.0版本开始，所有类名移除了 `Capture` 前缀。
 - 变量名斜体表示只读，粗体表示可覆写。
 
 :::
@@ -415,7 +415,7 @@ def onRequest(context, response):
 |   变量  |  类型 |  说明  |
 |  ----  | ----  | ----  |
 |*name*|str|应用（进程）名称。|
-|*id*|str|应用ID，未获取到为None。例如Android上是`packageName`，Mac上是`bundleId`。|
+|*id*|str|应用ID，未获取到为None。例如Android上是 `packageName`，Mac上是 `bundleId`。|
 |*path*|str|应用执行文件路径，未获取到为None。|
 
 代码示例：
@@ -465,7 +465,7 @@ def onRequest(context, response):
   }
 }
 ```
-我们需要将`version`的值修改为`2.0.0`。
+我们需要将 `version` 的值修改为 `2.0.0`。
 
 ```python
 from reqable import *

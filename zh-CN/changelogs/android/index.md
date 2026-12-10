@@ -41,8 +41,8 @@ sidebar_position: 4
 
 ## v3.3.13 <small><small>*2026-11-18*</small></small>
 - 💪【优化】提升调试列表搜索性能。
-- 💪【优化】gRPC请求的UA使用`Reqable/版本号`。
-- 🐞【修复】导出HAR文件时强制添加`.har`后缀的bug。
+- 💪【优化】gRPC请求的UA使用 `Reqable/版本号`。
+- 🐞【修复】导出HAR文件时强制添加 `.har` 后缀的bug。
 - 🐞【修复】从调试列表创建gRPC请求丢失metadata的bug。
 - 🐞【修复】抓包代理会导致数据量超过134M的请求卡住的bug。
 - 🐞【修复】抓包代理在处理Content—Length时出现32位整数溢出的bug。
@@ -60,7 +60,7 @@ sidebar_position: 4
 - 💪【优化】gRPC消息解析支持配置服务方法。
 - 💪【优化】访问控制支持配置CIDR格式地址。
 - 💪【优化】回环地址检测不限于127.0.0.1。
-- 💪【优化】支持`image/vnd.microsoft.icon`类型的图片预览。
+- 💪【优化】支持 `image/vnd.microsoft.icon` 类型的图片预览。
 - 🐞【修复】localhost强制解析为127.0.0.1的bug。
 - 🐞【修复】本地监听在应用重启后不生效的bug。
 - 🐞【修复】调试详情总览Tab中服务器地址IPv6格式显示不正确的bug。
@@ -84,13 +84,13 @@ sidebar_position: 4
 - 💪【优化】Axios代码生成提供是否使用async/await语法的选项。
 - 💪【优化】完善Python-Requests有关form请求的代码生成。
 - 🐞【修复】发送Digest授权请求会导致应用闪退的bug。
-- 🐞【修复】抓包时部分HTTP/1.1协议的请求路径可能会丢失`/http`和`/https`前缀的bug。
+- 🐞【修复】抓包时部分HTTP/1.1协议的请求路径可能会丢失 `/http` 和 `/https` 前缀的bug。
 - 🐞【修复】增强模式中Socks代理选项未生效的bug。
 
 ## v3.3.6 <small><small>*2026-10-28*</small></small>
 - 🚀【新功能】提供MCP支持。
 - 💪【优化】Reqable接口和MCP等支持启用访问令牌。
-- 💪【优化】URLEncoded请求体默认讲将`+`号解码为空格。
+- 💪【优化】URLEncoded请求体默认讲将 `+` 号解码为空格。
 - 💪【优化】调整设置界面中选项分类和顺序。
 
 ## v3.3.5 <small><small>*2026-10-23*</small></small>
@@ -99,7 +99,7 @@ sidebar_position: 4
 - 💪【优化】根证书相关的UI文案全部改成CA证书。
 - 💪【优化】gRPC服务列表方法显示去重。
 - 💪【优化】标记为Javascript类型但是实际为JSON的数据将会按照JSON显示。
-- 🐞【修复】导入cURL请求头部`:authority`处理不正确的bug。
+- 🐞【修复】导入cURL请求头部 `:authority` 处理不正确的bug。
 
 ## v3.3.4 <small><small>*2026-10-21*</small></small>
 - 💪【优化】gRPC现在会自动选择定义的首个服务方法。
@@ -134,7 +134,7 @@ sidebar_position: 4
 - 🚀【新功能】增强模式变更为高级会员功能。
 - 💪【优化】WebSocket请求测试支持自动保存到历史记录。
 - 💪【优化】WebSocket请求测试消息列表会在应用重启后自动恢复。
-- 💪【优化】cURL导入支持识别`curl.exe`。
+- 💪【优化】cURL导入支持识别 `curl.exe`。
 - 💪【优化】移除堆栈跟踪选项卡。
 - 💪【优化】URL输入提示选项迁移到全局设置中。
 - 💪【优化】增强模式提供切换SOCKS代理和HTTP代理选项的功能。
@@ -161,7 +161,7 @@ sidebar_position: 4
 ## v3.2.18 <small><small>*2026-08-04*</small></small>
 - 💪【优化】提高多语言国际化的文本内容质量。
 - 💪【优化】SOCKS5 UDP代理自动阻断HTTP3/QUIC请求。
-- 💪【优化】cURL导入支持识别带有`//`和`#`注释的内容。
+- 💪【优化】cURL导入支持识别带有 `//` 和 `#` 注释的内容。
 - 💪【优化】cURL导入忽略-o参数。
 
 ## v3.2.17 <small><small>*2026-07-29*</small></small>
@@ -186,10 +186,10 @@ sidebar_position: 4
 - 🐞【修复】导入cURL功能，当请求头中不包含Content-Type时，错误使用form表单导入而不是raw导入。
 
 ## v3.2.14 <small><small>*2026-07-24*</small></small>
-- 💪【优化】自动检测`binary/octet-stream`的实际数据类型。
-- 💪【优化】SOCKS5代理DNS解析使用本地解析而不是强制使用`8.8.8.8`解析服务器。
+- 💪【优化】自动检测 `binary/octet-stream` 的实际数据类型。
+- 💪【优化】SOCKS5代理DNS解析使用本地解析而不是强制使用 `8.8.8.8` 解析服务器。
 - 💪【优化】粘贴长文本时添加禁止提示。
-- 🐞【修复】WebSocket抓包`Sec-WebSocket-Extensions`响应处理不正确的bug。
+- 🐞【修复】WebSocket抓包 `Sec-WebSocket-Extensions` 响应处理不正确的bug。
 - 🐞【修复】WebSocket关闭后状态显示Aborted而不是Completed的bug。
 - 🐞【修复】压缩某些JSON字符串会卡死的bug。
 
@@ -219,7 +219,7 @@ sidebar_position: 4
 - 💪【优化】SSE支持配置自定义提取器。
 - 💪【优化】JSON Tree视图单击节点可以查看详情。
 - 🐞【修复】SSE列表和预览自动滚动到底部功能异常的bug。
-- 🐞【修复】缺失`Content-Length`的响应处理不正确的bug。
+- 🐞【修复】缺失 `Content-Length` 的响应处理不正确的bug。
 - 🐞【修复】使用socks5代理时DNS解析缓存处理不正确的bug。
 - 🐞【修复】抓包功能可能导致的闪退bug。
 
@@ -233,7 +233,7 @@ sidebar_position: 4
 - 💪【优化】socks5代理支持UDP。
 - 💪【优化】调试列表请求未完成时URL的Scheme不再使用代理协议名称。
 - 💪【优化】报告服务器URL添加语法高亮和自动补全功能。
-- 💪【优化】增强模式下代理协议使用`socks5`而不是`http`。
+- 💪【优化】增强模式下代理协议使用 `socks5` 而不是 `http`。
 - 🐞【修复】某些情况下代理服务器可能无法连接的bug。
 - 🐞【修复】API测试中请求体内存泄露的bug。
 - 🐞【修复】代理端口出现冲突并自动+1后添加远程设备无法连接的bug。
@@ -261,7 +261,7 @@ sidebar_position: 4
 - 🚀【新功能】开放Reqable各项功能控制接口。
 - 💪【优化】重新登录账户后将从云端全量同步数据，避免出现云端与本地数据不一致的问题。
 - 💪【优化】规则名称长度限制由32调整到64。
-- 💪【优化】环境变量添加`reqablePort`内置变量，表示当前代理端口。
+- 💪【优化】环境变量添加 `reqablePort` 内置变量，表示当前代理端口。
 - 🐞【修复】WebSocket测试无法从调试列表创建的bug。
 - 🐞【修复】WebSocket测试无法从调试列表添加到集合的bug。
 - 🐞【修复】307和308重定向将请求方法改为GET并丢弃请求体的bug。
@@ -274,7 +274,7 @@ sidebar_position: 4
 - 🐞【修复】数字域名无法解析的bug。
 
 ## v3.1.2 <small><small>*2026-05-26*</small></small>
-- 🐞【修复】URL参数`+`被自动解码为空格的bug。
+- 🐞【修复】URL参数 `+` 被自动解码为空格的bug。
 - 🐞【修复】生成cURL命令时单引号处理不正确的bug。
 - 🐞【修复】抓包详情中空响应体一直显示加载中的bug。
 - 🐞【修复】Android Magisk插件压缩包结构错误导致无法安装的bug。
@@ -299,8 +299,8 @@ sidebar_position: 4
 - 💪【优化】WebSocket对话视图每条文本消息最多显示4k长度。
 - 💪【优化】更新Magisk模块模板。
 - 🐞【修复】服务端使用X25519MLKEM768等新算法导致抓包失败的bug。
-- 🐞【修复】API中携带非规范`Referer`请求头会导致应用闪退的bug。
-- 🐞【修复】抓包详情总览中`Content-Type`显示不正确的bug。
+- 🐞【修复】API中携带非规范 `Referer` 请求头会导致应用闪退的bug。
+- 🐞【修复】抓包详情总览中 `Content-Type` 显示不正确的bug。
 - 🐞【修复】API集合和文件夹设置未能正常云同步的bug。
 - 🐞【修复】API请求Cookie头部未自动更新的bug。
 - 🐞【修复】调试列表复制cURL请求头顺序不正确的bug。
@@ -308,7 +308,7 @@ sidebar_position: 4
 ## v3.0.40 <small><small>*2026-03-27*</small></small>
 - 💪【优化】VPN服务不可用时显示相关提示。
 - 🐞【修复】原始标签页响应数据不会自动更新的bug。
-- 🐞【修复】curl命令中`-no-buffer`选项导致导入失败的bug。
+- 🐞【修复】curl命令中 `-no-buffer` 选项导致导入失败的bug。
 - 🐞【修复】结尾带分号的JSONP数据未能正常格式化bug。
 
 ## v3.0.39 <small><small>*2026-03-06*</small></small>
@@ -318,8 +318,8 @@ sidebar_position: 4
 - 🐞【修复】抓包可能出现SSL异常Missing Authority Key Identifier的问题。
 - 🐞【修复】抓包详情总览中的数据不会随着请求状态更新的bug。
 - 🐞【修复】抓包详情原始标签页中非ASCII头部的二进制数据不正确的bug。
-- 🐞【修复】自定义编码但未显示指明编码类型的`Content-Disposition`会导致保存响应内容时文件名出现乱码的bug。
-- 🐞【修复】curl命令中`-g`选项导致导入失败的bug。
+- 🐞【修复】自定义编码但未显示指明编码类型的 `Content-Disposition` 会导致保存响应内容时文件名出现乱码的bug。
+- 🐞【修复】curl命令中 `-g` 选项导致导入失败的bug。
 
 ## v3.0.38 <small><small>*2026-02-02*</small></small>
 - 🐞【修复】SOCKS代理URL未语法高亮的bug。
@@ -337,7 +337,7 @@ sidebar_position: 4
 - 🐞【修复】高分辨率显示器上字体显示异常问题。
 
 ## v3.0.35 <small><small>*2026-01-19*</small></small>
-- 💪【优化】urlencode请求文本模式下支持输入并解析`foo=bar&abc=123`格式。
+- 💪【优化】urlencode请求文本模式下支持输入并解析 `foo=bar&abc=123` 格式。
 
 ## v3.0.34 <small><small>*2026-01-16*</small></small>
 - 💪【优化】生成代码支持Dart-Dio。
@@ -364,7 +364,7 @@ sidebar_position: 4
 - 💪【优化】第三方登录图标按钮添加背景色。
 - 💪【优化】API测试请求头部不选中时可以继承文件夹中定义的公共头部。
 - 💪【优化】API测试请求参数不选中时可以继承文件夹中定义的公共参数。
-- 💪【优化】生成cURL时应当带有请求体但实际未带的时候自动填充`Content-Length`头部。
+- 💪【优化】生成cURL时应当带有请求体但实际未带的时候自动填充 `Content-Length` 头部。
 - 🐞【修复】API测试导出cURL未正确处理重复头部的bug。
 - 🐞【修复】API测试生成代码未正确处理重复头部的bug。
 
@@ -382,17 +382,17 @@ sidebar_position: 4
 - 💪【优化】更换cURL命令解析器。
 - 💪【优化】导入cURL时发现文件不存不再阻止导入。
 - 💪【优化】form-data增加对文件不存在的警告提醒。
-- 💪【优化】兼容一些非标准的`content-type`类型。
+- 💪【优化】兼容一些非标准的 `content-type` 类型。
 - 🐞【修复】WebSocket和SSE中HEX视图无法获取焦点导致快捷键无效的bug。
 - 🐞【修复】调试列表中SSE视图由于数据编码问题导致数据不显示的bug。
-- 🐞【修复】XML美化未能正确处理内嵌`>`和`<`的bug。
+- 🐞【修复】XML美化未能正确处理内嵌 `>` 和 `<` 的bug。
 - 🐞【修复】导入cURL单引号和双引号处理不正确的bug。
 
 ## v3.0.27 <small><small>*2025-11-18*</small></small>
 - 💪【优化】版本更新时显示全部的新版本日志。
 - 💪【优化】IP列表显示VPN地址。
 - 💪【优化】自动清理过时的日志文件。
-- 🐞【修复】导入cURL空值请求头时未去除`;`的bug。
+- 🐞【修复】导入cURL空值请求头时未去除 `;` 的bug。
 - 🐞【修复】从文件关联启动应用不会自动打开文件的bug。
 - 🐞【修复】API请求标签页保存提示状态在某些情况下显示不正确的bug。
 - 🐞【修复】应用重启后标签页未恢复退出前选中的远程设备的bug。
@@ -407,14 +407,14 @@ sidebar_position: 4
 - 💪【优化】API调试表单请求体切换到多行文本类型时自动打开文本编辑器并获取焦点。
 - 🐞【修复】非表格模式下数据初始不显示的bug。
 - 🐞【修复】API请求apikey授权值使用不正确的bug。
-- 🐞【修复】邮箱名称中包含`+`导致验证不通过的bug。
+- 🐞【修复】邮箱名称中包含 `+` 导致验证不通过的bug。
 
 ## v3.0.24 <small><small>*2025-11-12*</small></small>
 - 🐞【修复】从v2.32.0之前版本升级到新版本后二级文件夹数据丢失的bug。
 
 ## v3.0.23 <small><small>*2025-11-11*</small></small>
 - 💪【优化】启动应用时检测是否为版本降级并显示进行提醒。
-- 💪【优化】设置中添加`表格模式`视图控制选项。
+- 💪【优化】设置中添加 `表格模式` 视图控制选项。
 - 🐞【修复】API授权引用环境变量不生效的bug。
 - 🐞【修复】API授权引切换类型不生效的bug。
 - 🐞【修复】WebSocket请求头部名称被强制转成小写的bug。
@@ -426,7 +426,7 @@ sidebar_position: 4
 ## v3.0.22 <small><small>*2025-11-06*</small></small>
 - 💪【优化】便捷化登录注册操作步骤。
 - 💪【优化】生成代码PHP添加对curl_close的兼容判断。
-- 🐞【修复】侧边栏`+`菜单中WebSocket请求被创建成HTTP请求的bug。
+- 🐞【修复】侧边栏 `+` 菜单中WebSocket请求被创建成HTTP请求的bug。
 
 ## v3.0.21 <small><small>*2025-11-05*</small></small>
 - 🚀【新功能】付费功能由许可证授权改为账号授权。
@@ -447,7 +447,7 @@ sidebar_position: 4
 - 🐞【修复】API请求urlencode编码方式不正确的bug。
 - 🐞【修复】API请求自定义代理设置未正确保存的bug。
 - 🐞【修复】API请求修改请求体时未及时更新标签页修改状态的bug。
-- 🐞【修复】API请求重定向未能正确处理`//`起始的Location的bug。
+- 🐞【修复】API请求重定向未能正确处理 `//` 起始的Location的bug。
 - 🐞【修复】API请求全局设置部分场景不生效的bug。
 - 🐞【修复】API请求继承的Basic Auth中环境变量未解析的bug。
 - 🐞【修复】API请求Basic Auth中环境变量在切换当前环境后未生效的bug。
@@ -466,9 +466,9 @@ sidebar_position: 4
 
 ## v2.33.12 <small><small>*2025-04-23*</small></small>
 - 💪【优化】部分场景下的内存占用过大和卡顿问题。
-- 💪【优化】超大数据在原始Tab下显示为`<...>`避免性能问题。
+- 💪【优化】超大数据在原始Tab下显示为 `<...>` 避免性能问题。
 - 💪【优化】生成Python-Requests代码使用拼接的URL而不是params字典。
-- 💪【优化】API请求测试URL参数值中的`=`不再自动转码成`%3D`。
+- 💪【优化】API请求测试URL参数值中的 `=` 不再自动转码成 `%3D`。
 - 💪【优化】协同二维码IP地址列表删除VPN虚拟地址。
 - 🐞【修复】API请求测试URL参数名和参数值都为空时会丢失的bug。
 - 🐞【修复】切换网络后远程访问该设备出现请求回路的bug。
@@ -482,7 +482,7 @@ sidebar_position: 4
 
 ## v2.33.10 <small><small>*2025-04-21*</small></small>
 - 💪【优化】MIME为非文本类型时，数据将不会进行字符编码检测。
-- 💪【优化】API测试关闭`跟随调试`后切换到`不设置`而不是`跟随系统`。
+- 💪【优化】API测试关闭 `跟随调试` 后切换到 `不设置` 而不是 `跟随系统`。
 - 🐞【修复】Hex标签下保存的数据可能不是显示数据的bug。
 
 ## v2.33.9 <small><small>*2025-04-15*</small></small>
@@ -491,31 +491,31 @@ sidebar_position: 4
 ## v2.33.8 <small><small>*2025-04-02*</small></small>
 - 💪【优化】WebSocket和SSE帧详细数据自动格式化。
 - 💪【优化】添加应用支持多选模式。
-- 🐞【修复】从调试列表创建form-data请求未自动删除原始`Content-Type`头部的bug。
+- 🐞【修复】从调试列表创建form-data请求未自动删除原始 `Content-Type` 头部的bug。
 - 🐞【修复】导入CA证书后SSL证书缓存未清理的bug。
 - 🐞【修复】某些请求已经完成但状态显示为Processing或者Abort的bug。
 - 🐞【修复】API导出cURL未正确处理JSON注释的bug。
 
 ## v2.33.7 <small><small>*2025-03-27*</small></small>
-- 🐞【修复】API请求form-data头部`Content-Type`缺失boundary的bug。
+- 🐞【修复】API请求form-data头部 `Content-Type` 缺失boundary的bug。
 
 ## v2.33.6 <small><small>*2025-03-27*</small></small>
-- 💪【优化】API请求内置头部`Content-Type`和`Content-Length`设置为不可取消勾选。
+- 💪【优化】API请求内置头部 `Content-Type` 和 `Content-Length` 设置为不可取消勾选。
 - 💪【优化】API请求文本输入框在无内容时相关功能图标不再显示为可用状态。
 - 💪【优化】cURL导入urlencode时将会自动解码。
 - 💪【优化】cURL导出urlencode时如果值为空将会省略等于号。
-- 🐞【修复】API请求内置头部`Content-Length`可能不显示的bug。
+- 🐞【修复】API请求内置头部 `Content-Length` 可能不显示的bug。
 
 ## v2.33.5 <small><small>*2025-03-20*</small></small>
 - 💪【优化】JSON语法高亮采用循环模式。
 - 💪【优化】JSON Streaming数据显示时自动组合成数组。
 - 💪【优化】Set-Cookie解析不再校验数据合法性。
-- 🐞【修复】URL参数中`+`自动编码成`%2B`的bug。
+- 🐞【修复】URL参数中 `+` 自动编码成 `%2B` 的bug。
 - 🐞【修复】请求重定向新的URL编码错误的bug。
 
 ## v2.33.4 <small><small>*2025-03-17*</small></small>
-- 🐞【修复】API请求将`%20`转化成`+`号的bug。
-- 🐞【修复】重复`Transfer-Encoding`和`Content-Encoding`导致重复解码的bug。
+- 🐞【修复】API请求将 `%20` 转化成 `+` 号的bug。
+- 🐞【修复】重复 `Transfer-Encoding` 和 `Content-Encoding` 导致重复解码的bug。
 
 ## v2.33.3 <small><small>*2025-03-12*</small></small>
 - 💪【优化】大幅提升JSON语法高亮的性能。
@@ -531,7 +531,7 @@ sidebar_position: 4
 - 💪【优化】应用重启后自动恢复API测试的响应数据。
 - 💪【优化】API测试关闭URL输入时参数自动解码。
 - 💪【优化】API测试提供请求参数解码选项。
-- 💪【优化】API测试代理选项默认改为`不使用代理`。
+- 💪【优化】API测试代理选项默认改为 `不使用代理`。
 - 💪【优化】API集合自动检测并修复重复ID数据。
 - 💪【优化】统一边框和风格线的尺寸和色值。
 - 💪【优化】重定向时自动刷新Cookie。
@@ -546,14 +546,14 @@ sidebar_position: 4
 - 🐞【修复】重写、断点和脚本修改数据后可能出现乱码的bug。
 
 ## v2.32.3 <small><small>*2025-02-25*</small></small>
-- 💪【优化】未在`Content-Type`头部中指明charset时将尝试自动推理。
+- 💪【优化】未在 `Content-Type` 头部中指明charset时将尝试自动推理。
 - 💪【优化】导出curl窗口点击复制不再自动关闭弹窗或页面。
 - 💪【优化】数据库容量上限从10G上调到64G。
 - 💪【优化】API集合设置页面支持左右滑动Tab。
 - 🐞【修复】API请求合并Cookie可能失败的bug。
 - 🐞【修复】收藏的WebSocket数据打开可能出现灰屏的bug。
 - 🐞【修复】重定向信息展示UI重叠的bug。
-- 🐞【修复】响应头部不包含`Content-Length`和`Transfer-Encoding`时响应体处理不正确的bug。
+- 🐞【修复】响应头部不包含 `Content-Length` 和 `Transfer-Encoding` 时响应体处理不正确的bug。
 - 🐞【修复】API更新后API集合数据未更新的bug。
 - 🐞【修复】环境变量显示了数据导入入口的bug。
 
@@ -601,7 +601,7 @@ sidebar_position: 4
 - 💪【优化】API测试部分数据在文本编辑模式下支持环境变量自动补全和高亮。
 - 🐞【修复】API测试不勾选的参数重新加载后数据异常的bug。
 - 🐞【修复】API测试Digest授权可能不成功的bug。
-- 🐞【修复】导入cmd格式的cURL未正确处理部分`^`转义符的bug。
+- 🐞【修复】导入cmd格式的cURL未正确处理部分 `^` 转义符的bug。
 - 🐞【修复】部分JSONP无法自动解析成JSON的bug。
 - 🐞【修复】环境变量在表格视图中未能正常以ellipsis方式显示的bug。
 - 🐞【修复】升级版本后启动可能报错的bug。
@@ -620,9 +620,9 @@ sidebar_position: 4
 - 💪【优化】部分大文本导致应用卡顿的问题。
 - 💪【优化】SSE支持显示非标准格式消息。
 - 💪【优化】SSE搜索不区分大小写。
-- 💪【优化】SSE消息列表支持快捷键`Control + F`打开搜索输入。
+- 💪【优化】SSE消息列表支持快捷键 `Control + F` 打开搜索输入。
 - 💪【优化】SSE消息列表显示原始数据而不是格式化的数据。
-- 💪【优化】WebSocket消息列表支持快捷键`Control + F`打开搜索输入。
+- 💪【优化】WebSocket消息列表支持快捷键 `Control + F` 打开搜索输入。
 - 💪【优化】WebSocket消息列表显示原始数据而不是格式化的数据。
 - 💪【优化】JSON Tree支持复制节点的路径。
 - 💪【优化】JSON Tree支持展开和折叠全部子节点。
@@ -640,7 +640,7 @@ sidebar_position: 4
 - 💪【优化】细微调整亮色和暗色主题背景色。
 - 💪【优化】访问代理端口的请求可以正常显示在调试列表中。
 - 💪【优化】请求体和响应体数据在不同视图之间切换时会自动保存状态。
-- 💪【优化】basic授权请求生成的URL使用`--basic`参数而不是`Authorization`请求头。
+- 💪【优化】basic授权请求生成的URL使用 `--basic` 参数而不是 `Authorization` 请求头。
 - 💪【优化】Encoding错误的数据会显示原始数据而不是FormatException报错提示。
 - 🐞【修复】通过向局域网IP + 代理端口发送请求时出现无限循环回路的bug。
 
@@ -649,12 +649,12 @@ sidebar_position: 4
 - 🐞【修复】部分HTTP流量显示为无响应的bug。
 
 ## v2.29.1 <small><small>*2024-11-14*</small></small>
-- 🐞【修复】导入cUrl后`-u`授权信息丢失的bug。
+- 🐞【修复】导入cUrl后 `-u` 授权信息丢失的bug。
 - 🐞【修复】部分HTTP流量可能不显示的bug。
 
 ## v2.29.0 <small><small>*2024-11-10*</small></small>
 - 🚀【新功能】部分列表提供排序选项。
-- 💪【优化】API请求参数`空值省略等于号`选项迁移到请求设置中。
+- 💪【优化】API请求参数 `空值省略等于号` 选项迁移到请求设置中。
 - 💪【优化】Python-Requests代码生成模板。
 - 🐞【修复】API测试上传文件名不再进行URL编码。
 - 🐞【修复】解析Multipart头部自动转成小写问题。
@@ -665,7 +665,7 @@ sidebar_position: 4
 ## v2.27.2 <small><small>*2024-10-29*</small></small>
 - 💪【优化】调整部分对话框的UI细节。
 - 💪【优化】切换查看数据时保持请求体和响应体选择的显示类型。
-- 💪【优化】记住`按域名分组`选项。
+- 💪【优化】记住 `按域名分组` 选项。
 - 🐞【修复】收藏的请求添加或修改备注不会保存的bug。
 - 🐞【修复】非ASCII文件名导致Multipart数据无法正常显示的bug。
 - 🐞【修复】API请求测试导入cURL或者原始报文时部分配置项不生效的bug。
@@ -733,7 +733,7 @@ sidebar_position: 4
 
 ## v2.22.0 <small><small>*2024-08-19*</small></small>
 - 💪【优化】改善配置文件存储性能。
-- 🐞【修复】Form表单多次解码导致`+`变成空格的bug。
+- 🐞【修复】Form表单多次解码导致 `+` 变成空格的bug。
 - 🐞【修复】HexViewer选中区域可能会随着WebSocket数据更新丢失的bug。
 - 🐞【修复】Content-Encoding deflate未正确编解码的bug。
 - 🐞【修复】Basic Auth环境变量未生效的bug。
@@ -751,7 +751,7 @@ sidebar_position: 4
 ## v2.21.2 <small><small>*2024-08-01*</small></small>
 - 💪【优化】调试列表记录支持显示Early Hints。
 - 💪【优化】调试功能记录支持显示Trailers。
-- 💪【优化】支持`Windows-31J`、`Shift-31J`和`EUC-JP`字符编码。
+- 💪【优化】支持 `Windows-31J`、`Shift-31J` 和 `EUC-JP` 字符编码。
 - 💪【优化】调整HexViewer视图以更好适应移动设备。
 - 💪【优化】协同设备页面提供快捷选择应用程序的入口。
 - 🐞【修复】Early Hints导致响应头和响应体无法正确显示的bug。
@@ -767,9 +767,9 @@ sidebar_position: 4
 - 🚀【新功能】代理服务器支持访问控制。
 - 🚀【新功能】Multipart请求支持文本编辑模式。
 - 🚀【新功能】请求参数、请求头等支持一键复制为JSON格式。
-- 🚀【新功能】侧边栏新增`设置`入口。
-- 🚀【新功能】侧边栏新增`问题反馈`入口。
-- 🚀【新功能】侧边栏新增`评价应用`入口。
+- 🚀【新功能】侧边栏新增 `设置` 入口。
+- 🚀【新功能】侧边栏新增 `问题反馈` 入口。
+- 🚀【新功能】侧边栏新增 `评价应用` 入口。
 - 💪【优化】Tab标题文字样式和指示器逻辑样式变更。
 - 💪【优化】HAR导出请求体和响应体优先不使用base64编码。
 - 💪【优化】兼容某些非规范的IPv6代理请求。
@@ -793,7 +793,7 @@ sidebar_position: 4
 
 ## v2.20.0 <small><small>*2024-07-08*</small></small>
 - 🚀【新功能】支持数据发送到指定服务器功能。
-- 🚀【新功能】支持`zstd`编解码。
+- 🚀【新功能】支持 `zstd` 编解码。
 - 🚀【新功能】支持C# HttpClient和RestSharp代码生成。
 - 🚀【新功能】支持Java Apache HttpClient代码生成。
 - 💪【优化】SSL代理规则支持配置端口号。
@@ -809,7 +809,7 @@ sidebar_position: 4
 ## v2.19.1 <small><small>*2024-07-02*</small></small>
 - 💪【优化】API请求优先使用自定义Host作为SNI。
 - 💪【优化】API请求参数、头部、表单文本模式编辑自动转换JSON键值对。
-- 💪【优化】curl导入和导出支持`--insecure`选项。
+- 💪【优化】curl导入和导出支持 `--insecure` 选项。
 - 💪【优化】增强模式DNS解析逻辑。
 - 🐞【修复】顶部安全区高度过大的bug。
 
@@ -840,7 +840,7 @@ sidebar_position: 4
 ## v2.18.0 <small><small>*2024-06-11*</small></small>
 - 🚀【新功能】WebSocket内容支持搜索和过滤。
 - 💪【优化】完善证书导入导出失败的提示文案。
-- 💪【优化】API请求URL中的`=`不再进行自动编码。
+- 💪【优化】API请求URL中的 `=` 不再进行自动编码。
 - 💪【优化】完善Android证书安装引导提示。
 - 🐞【修复】cURL导入和导出单引号未做转义处理的bug。
 - 🐞【修复】SSL证书开关状态无法保存的bug。
@@ -848,10 +848,10 @@ sidebar_position: 4
 
 ## v2.17.0 <small><small>*2024-06-05*</small></small>
 - 🚀【新功能】支持自定义SSL拦截策略（即SSL代理）。
-- 🚀【新功能】数据详情`原始`标签新增搜索按钮。
+- 🚀【新功能】数据详情 `原始` 标签新增搜索按钮。
 - 🚀【新功能】移除辅助服务应用。
 - 🚀【新功能】支持IPv6。
-- 💪【优化】移除SSL旁路功能，合并到`SSL代理`功能中。
+- 💪【优化】移除SSL旁路功能，合并到 `SSL代理` 功能中。
 - 💪【优化】抓包流量记录提供更多的导出方案。
 - 💪【优化】自动记住换行勾选状态。
 - 💪【优化】支持打开浏览器下载crt格式证书。
@@ -866,7 +866,7 @@ sidebar_position: 4
 
 ## v2.16.0 <small><small>*2024-05-17*</small></small>
 - 🚀【新功能】WebSocket支持列表显示模式。
-- 🚀【新功能】请求参数支持设置空值是否省略`=`。
+- 🚀【新功能】请求参数支持设置空值是否省略 `=`。
 - 🚀【新功能】支持从首页快速选择目标应用。
 - 💪【优化】从调试列表创建API请求不再校验请求头是否是非ASCII字符。
 - 💪【优化】WebSocket默认显示由对话模式改为列表模式。
@@ -895,7 +895,7 @@ sidebar_position: 4
 - 🐞【修复】总览中客户端证书内容展示不正确的bug。
 
 ## v2.14.1 <small><small>*2024-04-30*</small></small>
-- 💪【优化】流量分析支持`Content-Length`不正常的请求。
+- 💪【优化】流量分析支持 `Content-Length` 不正常的请求。
 - 💪【优化】请求体和响应体保存文件名。
 - 💪【优化】API请求测试不再校验响应头合法性。
 - 🐞【修复】API测试请求URL输入框参数解析异常的bug。
@@ -917,7 +917,7 @@ sidebar_position: 4
 ## v2.12.1 <small><small>*2024-04-19*</small></small>
 - 🐞【修复】API请求全局设置某些情况下不生效的bug。
 - 🐞【修复】API请求域名使用环境变量无法关联Cookie的bug。
-- 🐞【修复】API请求参数中输入`=`和`&`出现异常的bug。
+- 🐞【修复】API请求参数中输入 `=` 和 `&` 出现异常的bug。
 - 🐞【修复】从调试列表创建API请求参数自动解码导致异常的bug。
 - 🐞【修复】表格模式输入提示列表在靠近应用底部位置会被遮挡的bug。
 - 🐞【修复】导入p12证书可能导致闪退的bug。
@@ -934,7 +934,7 @@ sidebar_position: 4
 ## v2.11.1 <small><small>*2024-04-09*</small></small>
 - 🚀【新功能】社区版API集合数量不再设限。
 - 💪【优化】移除API集合层级上限最大为4的限制。
-- 💪【优化】自动识别`application/octet-stream`内容是否是文本。
+- 💪【优化】自动识别 `application/octet-stream` 内容是否是文本。
 - 💪【优化】调整调试列表的UI边距。
 - 💪【优化】调整调试列表URL的显示颜色。
 - 🐞【修复】文本和编辑器长按选择菜单位置不正确的bug。
@@ -944,8 +944,8 @@ sidebar_position: 4
 ## v2.10.1 <small><small>*2024-04-02*</small></small>
 - 💪【优化】Query参数解析自动识别gbk编码。
 - 💪【优化】查看URL打开新页面而不是弹窗。
-- 🐞【修复】环境变量`<<url>>`不会高亮的bug。
-- 🐞【修复】某些情况下`chunked`解码异常的bug。
+- 🐞【修复】环境变量 `<<url>>` 不会高亮的bug。
+- 🐞【修复】某些情况下 `chunked` 解码异常的bug。
 - 🐞【修复】导出HAR格式报错的bug。
 
 ## v2.10.0 <small><small>*2024-03-29*</small></small>
@@ -955,7 +955,7 @@ sidebar_position: 4
 - 🐞【修复】代码生成部分语言请求参数重复编码的bug。
 - 🐞【修复】API测试Form表单请求提示保存逻辑不正确的bug。
 - 🐞【修复】API测试请求参数文本编辑解析异常的bug。
-- 🐞【修复】API测试请求参数和请求头以`_`开头的名称不支持高亮的bug。
+- 🐞【修复】API测试请求参数和请求头以 `_` 开头的名称不支持高亮的bug。
 - 🐞【修复】环境名称可以为空字符串的bug。
 - 🐞【修复】Set-Cookie解析到非法值无法正常显示的bug。
 - 🐞【修复】HEX导出数据不正确的bug。
@@ -966,9 +966,9 @@ sidebar_position: 4
 - 🚀【新功能】API测试请求支持重命名。
 - 💪【优化】生成Python-Requests代码使用请求参数而不是长url。
 - 🐞【修复】API测试请求无法使用Python脚本处理Form数据的bug。
-- 🐞【修复】API测试请求urlencode空格编码成`%20`而不是`+`的bug。
+- 🐞【修复】API测试请求urlencode空格编码成 `%20` 而不是 `+` 的bug。
 - 🐞【修复】API测试请求关闭标签页提示保存逻辑不正确的bug。
-- 🐞【修复】导入cURL未能正确处理`--data-raw`数据的bug。
+- 🐞【修复】导入cURL未能正确处理 `--data-raw` 数据的bug。
 
 ## v2.8.2 <small><small>*2024-03-12*</small></small>
 - 💪【优化】不同请求方法使用不同颜色显示。
@@ -976,7 +976,7 @@ sidebar_position: 4
 - 🐞【修复】导入ApiFox集合某些情况下失败的bug。
 - 🐞【修复】原始响应数据内容显示不正确的bug。
 - 🐞【修复】请求参数和Cookie文本模式下高亮显示不正确的bug。
-- 🐞【修复】导出HAR格式`startedDateTime`时间戳格式不正确的bug。
+- 🐞【修复】导出HAR格式 `startedDateTime` 时间戳格式不正确的bug。
 - 🐞【修复】App应用名称显示不正确的bug。
 
 ## v2.8.0 <small><small>*2024-02-29*</small></small>
@@ -988,7 +988,7 @@ sidebar_position: 4
 - 🐞【修复】Cookie自动更新机制导致关闭Tab时提示需要保存的bug。
 - 🐞【修复】导入cURL功能'--data-urlencode'参数解析不正确的bug。
 - 🐞【修复】Tab标题显示内容被截断的bug。
-- 🐞【修复】HAR文件中的`wss`识别成`ws`的bug。
+- 🐞【修复】HAR文件中的 `wss` 识别成 `ws` 的bug。
 - 🐞【修复】部分Dialog弹窗底部内容显示不全的bug。
 - 🐞【修复】编辑器Toolbar显示和消失逻辑处理不正确的bug。
 
@@ -1001,7 +1001,7 @@ sidebar_position: 4
 ## v2.7.0 <small><small>*2024-02-20*</small></small>
 - 🐞【修复】未修改的API Tab关闭时会提示保存的bug。
 - 🐞【修复】关闭其他Tab会关闭全部Tab的bug。
-- 🐞【修复】请求参数中`空格`和`=`编码不正确的bug。
+- 🐞【修复】请求参数中 `空格` 和 `=` 编码不正确的bug。
 
 ## v2.6.3 <small><small>*2024-02-07*</small></small>
 - 💪【优化】远程设备断开后立即重连改为等待5秒重连。
@@ -1017,7 +1017,7 @@ sidebar_position: 4
 - 🚀【新功能】协同模式下显示画中画窗口。
 - 💪【优化】修正adb安装证书的指引命令。
 - 🐞【修复】编辑器语法高亮可能不正确的bug。
-- 🐞【修复】URL结尾`/`丢失的bug。
+- 🐞【修复】URL结尾 `/` 丢失的bug。
 - 🐞【修复】HexViewer会默认获取焦点的bug。
 - 🐞【修复】调试流量显示IP而不是域名的bug。
 - 🐞【修复】远程设备地址变化后重新扫描的设备地址显示不正确的bug。
@@ -1057,8 +1057,8 @@ sidebar_position: 4
 - 🚀【新功能】重做二级代理相关功能。
 - 🚀【新功能】支持双击标题打开搜索栏。
 - 🐞【修复】生成的cURL未合并Cookie的bug。
-- 🐞【修复】API请求无法发送`Referer`头部的bug。
-- 🐞【修复】生成代码丢失`application/x-www-form-urlencoded`头部的bug。
+- 🐞【修复】API请求无法发送 `Referer` 头部的bug。
+- 🐞【修复】生成代码丢失 `application/x-www-form-urlencoded` 头部的bug。
 - 🐞【修复】导出P12格式证书可能崩溃的bug。
 - 🐞【修复】代理端口号显示和实际不一致的bug。
 - 🐞【修复】远程设备地址变更后可能无法协同的bug。

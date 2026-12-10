@@ -30,7 +30,7 @@ Reqable采用经典的MITM（中间人）方式对HTTP请求进行抓包，在�
 
 - 支持 `HTTP/1.x` 和 `HTTP2`，`HTTP3(QUIC)` 暂不支持。
 - 支持 `TLSv1.2` 和 `TLSv1.3`，国密暂不支持。
-- 支持 `HTTP` 、`HTTPS` 、`Socks4` 、`Socks4a` 和 `Socks5` 代理协议。
+- 支持 `HTTP`、`HTTPS`、`Socks4`、`Socks4a` 和 `Socks5` 代理协议。
 - 支持 `WebSocket`（基于 `HTTP 1.1` 升级）协议。
 - 支持 `Server-Sent Events(SSE)` 协议。
 - 支持 `gRPC` 协议。
@@ -52,7 +52,7 @@ Reqable可以编辑、发送和管理REST API请求，支持API集合、环境�
 
 ### 2.1 协议支持
 
-- 支持 `HTTP/1.1` 、`HTTP2` 和 `HTTP3(QUIC)` 协议。
+- 支持 `HTTP/1.1`、`HTTP2` 和 `HTTP3(QUIC)` 协议。
 - 支持 `WebSocket`（基于 `HTTP 1.1` 升级）协议。
 - 支持 `Server-Sent Events(SSE)` 协议。
 - 支持 `gRPC` 协议。
@@ -60,7 +60,7 @@ Reqable可以编辑、发送和管理REST API请求，支持API集合、环境�
 
 ### 2.2 API集合
 
-Reqable支持导入 `Postman` 、`Swagger` 、`Insomnia` 、`Hoppscotch` 、`ApiFox` 、`ApiPost` 、`RapidApi(Paw)` 、`cURL` 和 `HAR`等文件格式。
+Reqable支持导入 `Postman`、`Swagger`、`Insomnia`、`Hoppscotch`、`ApiFox`、`ApiPost`、`RapidApi(Paw)`、`cURL` 和 `HAR` 等文件格式。
 
 未登录Reqable账号的情况下，API集合使用本地离线存储，仅在当前设备可以访问。如果需要将集合数据存储到云端和在多设备间同步，需要注册登录Reqable账号。
 

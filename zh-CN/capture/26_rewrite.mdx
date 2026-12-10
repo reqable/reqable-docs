@@ -4,7 +4,7 @@ import Shortcut from '@site/src/components/Shortcut';
 
 重写是Reqable的核心调试功能之一，通过预设规则自动修改请求或者响应。Reqable的重写支持5种模式，分别是[重定向](#redirect)、[替换请求](#replace-req)、[替换响应](#replace-res)、[修改请求](#modify-req)和[修改响应](#modify-res)。
 
-重写可以通过菜单`调试` -> `重写` -> `启用`开启重写功能（快捷键<Shortcut>Shift + Control + K</Shortcut>），在重写开启后，快捷操作栏上的将会显示重写激活的图标。
+重写可以通过菜单 `调试` -> `重写` -> `启用` 开启重写功能（快捷键<Shortcut>Shift + Control + K</Shortcut>），在重写开启后，快捷操作栏上的将会显示重写激活的图标。
 
 ![](arts/rewrite_01.png)
 
@@ -47,7 +47,7 @@ import Shortcut from '@site/src/components/Shortcut';
 
 ### 重定向{#redirect}
 
-相比于[镜像](mirror)功能，重写重定向提供了更加细粒度的重定向操作，例如一个客户端请求A：`https://hello.com/foo`，可以重定向为返回请求B：`https://world.com/bar` 的结果。重写重定向属于请求转发，可以理解为`Map Remote`，和HTTP协议3xx状态码的重定向不同。
+相比于[镜像](mirror)功能，重写重定向提供了更加细粒度的重定向操作，例如一个客户端请求A：`https://hello.com/foo`，可以重定向为返回请求B：`https://world.com/bar` 的结果。重写重定向属于请求转发，可以理解为 `Map Remote`，和HTTP协议3xx状态码的重定向不同。
 
 ![](arts/rewrite_04.png)
 

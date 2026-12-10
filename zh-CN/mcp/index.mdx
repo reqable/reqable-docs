@@ -10,7 +10,7 @@ sidebar_position: 6
 
 ### 什么是MCP服务器
 
-Reqable MCP（Model Context Protocol，模型上下文协议）是一项允许AI助手（如Claude、Cursor、Codex等其他兼容支持MCP的工具）直接与Reqable应用程序交互的功能。Reqable提供的MCP服务器直接内置在Reqable的安装包中，无需额外下载和安装，支持以`stdio`的方式配置到AI助手中。
+Reqable MCP（Model Context Protocol，模型上下文协议）是一项允许AI助手（如Claude、Cursor、Codex等其他兼容支持MCP的工具）直接与Reqable应用程序交互的功能。Reqable提供的MCP服务器直接内置在Reqable的安装包中，无需额外下载和安装，支持以 `stdio` 的方式配置到AI助手中。
 
 在AI助手中配置好Reqable MCP服务器后，便可以让AI助手来操控Reqable，例如：
 
@@ -18,8 +18,8 @@ Reqable MCP（Model Context Protocol，模型上下文协议）是一项允许AI
 - 分析 `reqable.com` 相关的请求。
 - 对全部的 `reqable.com` 域名的请求创建断点。
 - 新建一个脚本规则，对抓包ID 2请求的响应进行AES解密，并输出解密后数据到控制台。
-- 新建一个重写规则，将`https://reqable.com`的响应体中全部的 `123` 都改成 `456` 。
-- 新建一个名称为`Development`的API集合，将本项目中调用到的全部的接口保存到其中，并添加说明文档。
+- 新建一个重写规则，将 `https://reqable.com` 的响应体中全部的 `123` 都改成 `456`。
+- 新建一个名称为 `Development` 的API集合，将本项目中调用到的全部的接口保存到其中，并添加说明文档。
 - 预测明天哪只股票会涨停（🐶这个不支持）。
 
 ![](arts/mcp_02.png)
@@ -34,13 +34,13 @@ Reqable MCP（Model Context Protocol，模型上下文协议）是一项允许AI
 
 https://mp.weixin.qq.com/s/7qWrara2ELJBhGvsvBqbbw
 
-如果要让AI控制非本机（例如手机）的Reqable，在配置MCP时可以使用 `--host` 和 `--port`参数。
+如果要让AI控制非本机（例如手机）的Reqable，在配置MCP时可以使用 `--host` 和 `--port` 参数。
 
 | 参数 | 缩写 | 说明 | 默认值 |
 | --- | --- | --- | --- |
 | `--host` | `-h` | 可选，Reqable API 服务地址。 | `127.0.0.1` |
 | `--port` | `-p` | 可选，Reqable API 服务端口。 | 优先读取 Reqable 本地配置中的 `proxyPort`，读取失败时回退到 `9000` |
-| `--scope` | `-s` | 可选，控制注册哪些工具， `minimal` 仅注册常用工具, `all` 注册全部工具。 | `minimal` |
+| `--scope` | `-s` | 可选，控制注册哪些工具，`minimal` 仅注册常用工具, `all` 注册全部工具。 | `minimal` |
 
 ### 支持功能
 

@@ -10,7 +10,7 @@ Reqable支持多种类型的请求体，包括：
 - [Urlencode](#urlencode)
 - [文件](#binary)
 
-点击`数据类型`下拉菜单可以切换请求体类型：
+点击 `数据类型` 下拉菜单可以切换请求体类型：
 
 ![](arts/body_01.png)
 
@@ -24,7 +24,7 @@ JSON是最常见的请求类型，Reqable提供了一个支持语法高亮的编
 
 ![](arts/body_02.png)
 
-JSON类型会在[内置请求头](header#builtin)中自动追加 `Content-Type: application/json`和`Content-Length`（发送请求时自动计算其值）。
+JSON类型会在[内置请求头](header#builtin)中自动追加 `Content-Type: application/json` 和 `Content-Length`（发送请求时自动计算其值）。
 
 ![](arts/body_03.png)
 
@@ -42,7 +42,7 @@ JSON数据支持使用注释，被注释的内容在请求时将不会被发送�
 
 ![](arts/body_05.png)
 
-Text类型会在[内置请求头](header#builtin)中自动追加 `Content-Type: text/plain`和`Content-Length`（发送请求时自动计算其值）。
+Text类型会在[内置请求头](header#builtin)中自动追加 `Content-Type: text/plain` 和 `Content-Length`（发送请求时自动计算其值）。
 
 ![](arts/body_06.png)
 
@@ -52,17 +52,17 @@ XML类型请求体支持语法高亮：
 
 ![](arts/body_07.png)
 
-XML类型会在[内置请求头](header#builtin)中自动追加 `Content-Type: application/xml`和`Content-Length`（发送请求时自动计算其值）。
+XML类型会在[内置请求头](header#builtin)中自动追加 `Content-Type: application/xml` 和 `Content-Length`（发送请求时自动计算其值）。
 
 ![](arts/body_08.png)
 
 ### Raw {#raw}
 
-Raw类型和[Text](#text)类似，区别在于不会在[内置请求头](header#builtin)中自动追加`Content-Type`，适合用户自定义的类型。
+Raw类型和[Text](#text)类似，区别在于不会在[内置请求头](header#builtin)中自动追加 `Content-Type`，适合用户自定义的类型。
 
 ### Form-data {#multipart}
 
-Form-data支持三种分部类型：`单行文本`、`多行文本`和`文件`：
+Form-data支持三种分部类型：`单行文本`、`多行文本` 和 `文件`：
 
 ![](arts/body_09.png)
 
@@ -78,7 +78,7 @@ Reqable还支持编辑每个分部的头部信息：
 
 ![](arts/body_12.png)
 
-Multipart类型会在[内置请求头](header#builtin)中自动追加 `Content-Type: multipart/form-data`和`Content-Length`（发送请求时自动计算其值）。
+Multipart类型会在[内置请求头](header#builtin)中自动追加 `Content-Type: multipart/form-data` 和 `Content-Length`（发送请求时自动计算其值）。
 
 ![](arts/body_13.png)
 
@@ -100,11 +100,11 @@ foo=bar&hello=reqable
 
 ![](arts/body_14.png)
 
-另外，也可以切换到文本模式进行编辑。文本模式下， 支持使用`//`注释来取消勾选。
+另外，也可以切换到文本模式进行编辑。文本模式下， 支持使用 `//` 注释来取消勾选。
 
 ![](arts/body_15.png)
 
-表单类型会在[内置请求头](header#builtin)中自动追加 `Content-Type: application/x-www-form-urlencoded`和`Content-Length`（发送请求时自动计算其值）。
+表单类型会在[内置请求头](header#builtin)中自动追加 `Content-Type: application/x-www-form-urlencoded` 和 `Content-Length`（发送请求时自动计算其值）。
 
 ![](arts/body_16.png)
 
@@ -114,6 +114,6 @@ foo=bar&hello=reqable
 
 ![](arts/body_17.png)
 
-文件类型会在[内置请求头](header#builtin)中自动追加相应`Content-Type`（自动推导）和`Content-Length`（发送请求时自动计算其值）。
+文件类型会在[内置请求头](header#builtin)中自动追加相应 `Content-Type`（自动推导）和 `Content-Length`（发送请求时自动计算其值）。
 
 ![](arts/body_18.png)

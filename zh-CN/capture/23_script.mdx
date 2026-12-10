@@ -4,7 +4,7 @@ import Shortcut from '@site/src/components/Shortcut';
 
 脚本是Reqable的核心调试功能之一，支持编写python脚本处理HTTP请求和响应。Reqable提供了一套基于Python的API，在脚本中，我们可以对请求和响应的数据进行修改、替换或者删除，甚至还可以中断请求和响应。除了使用Reqable内置的API，用户还可以使用自己安装的各种Python包，例如requests等。
 
-脚本可以通过菜单`调试` -> `脚本` -> `启用`开启脚本功能（快捷键<Shortcut>Shift + Control + P</Shortcut>），在脚本开启后，快捷操作栏上的将会显示脚本激活的图标。
+脚本可以通过菜单 `调试` -> `脚本` -> `启用` 开启脚本功能（快捷键<Shortcut>Shift + Control + P</Shortcut>），在脚本开启后，快捷操作栏上的将会显示脚本激活的图标。
 
 ![](arts/script_01.png)
 
@@ -35,7 +35,7 @@ import Shortcut from '@site/src/components/Shortcut';
 
 ### 编写脚本
 
-脚本使用python3运行，必须使用python3的语法。脚本提供两个函数调用入口：`onRequest`和`onResponse`，顾名思义即请求和响应。
+脚本使用python3运行，必须使用python3的语法。脚本提供两个函数调用入口：`onRequest` 和 `onResponse`，顾名思义即请求和响应。
 
 脚本修改后会自动保存，也可以手动使用快捷键 <Shortcut>Control + S</Shortcut> 立即保存。
 
@@ -46,7 +46,7 @@ import Shortcut from '@site/src/components/Shortcut';
 
 :::info 请求中断
 
-如果需要中断此请求，onRequest函数结果返回`None`即可！
+如果需要中断此请求，onRequest函数结果返回 `None` 即可！
 
 :::
 
@@ -57,7 +57,7 @@ import Shortcut from '@site/src/components/Shortcut';
 
 :::info 响应中断
 
-如果需要中断此响应，onResponse函数结果返回`None`即可！
+如果需要中断此响应，onResponse函数结果返回 `None` 即可！
 
 :::
 
