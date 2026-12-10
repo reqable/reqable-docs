@@ -14,7 +14,7 @@ As Reqable evolves, we may make adjustments, such as making certain paid feature
 
 ### Cloud Storage
 
-Reqable supports syncing data to the cloud. Basic members receive up to `100M` of storage, while Premium members receive up to `1G`.
+Reqable supports syncing data to the cloud. You need to sign in to your account and enable cloud sync mode. Basic members receive up to `100M` of storage, while Premium members receive up to `1G`.
 
 ![](./arts/storage.png)
 
