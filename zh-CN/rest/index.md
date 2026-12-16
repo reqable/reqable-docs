@@ -11,17 +11,5 @@ API测试是Reqable的两大基本功能之一，帮助开发者调试接口API�
 ![](arts/rest.png)
 
 Reqable提供了多样化的API测试功能：
-- [请求方法](method)
-- [请求头部](header)
-- [请求体](body)
-- [协议版本](protocol)
-- [请求ID](request_id)
-- [Cookie](cookie)
-- [授权](authorization)
-- [代理](proxy)
-- [重定向](redirect)
 - [历史](history)
 - [集合](collection)
-- [设置](settings)
-- [性能指标](metrics)
-- [cURL支持](curl)

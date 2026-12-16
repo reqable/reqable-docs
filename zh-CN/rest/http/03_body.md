@@ -15,7 +15,7 @@ Reqable支持多种类型的请求体，包括：
 ![](arts/body_01.png)
 
 :::info
-请求体支持使用[环境变量](../environment)。
+请求体支持使用[环境变量](../../environment)。
 :::
 
 ### JSON {#json}

@@ -15,7 +15,7 @@ Tap the `Content Type` drop-down menu to switch the request body type:
 ![](arts/body_01.png)
 
 :::info
-Request bodies support the use of [Environment Variables](../environment).
+Request bodies support the use of [Environment Variables](../../environment).
 :::
 
 ### JSON {#json}

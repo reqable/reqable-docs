@@ -40,7 +40,7 @@ Reqable支持将数据同步到云端，需要登录账号并开启云端同步�
 
 Reqable支持发送 `HTTP/1.1`、`HTTP2` 以及 `HTTP3(QUIC)` 请求，其中 `HTTP3(QUIC)` 仅对高级会员开放。
 
-![](../rest/arts/protocol_04.png)
+![](../rest/http/arts/protocol_04.png)
 
 :::info
 如果服务端不支持 `HTTP3(QUIC)` 协议版本，则会被降级到 `HTTP/1.1`，可以在响应标签上查看实际使用的协议版本。

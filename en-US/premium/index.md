@@ -40,7 +40,7 @@ For Basic members, MCP supports read-only operations, such as reading captured t
 
 Reqable supports sending `HTTP/1.1`, `HTTP2`, and `HTTP3(QUIC)` requests. `HTTP3(QUIC)` is available exclusively to Premium members.
 
-![](../rest/arts/protocol_04.png)
+![](../rest/http/arts/protocol_04.png)
 
 :::info
 If the server does not support `HTTP3(QUIC)`, the request falls back to `HTTP/1.1`. You can check the protocol version actually used in the response tab.

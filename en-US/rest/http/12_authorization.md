@@ -9,7 +9,7 @@ Reqable provides multiple authorization methods:
 - [Digest Auth](#digest-auth)
 
 :::info
-Authorization supports the use of [Environment Variables](../environment).
+Authorization supports the use of [Environment Variables](../../environment).
 :::
 
 ### Inherit {#inherit}

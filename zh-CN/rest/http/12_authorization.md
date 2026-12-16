@@ -9,7 +9,7 @@ Reqable提供了多种授权模式：
 - [Digest Auth](#digest-auth)
 
 :::info
-授权支持使用[环境变量](../environment)。
+授权支持使用[环境变量](../../environment)。
 :::
 
 ### 继承 {#inherit}

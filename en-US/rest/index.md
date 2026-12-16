@@ -11,17 +11,5 @@ API testing is one of the two basic features of Reqable. Reqable currently suppo
 ![](arts/rest.png)
 
 Reqable provides a variety of API testing features:
-- [Method](method)
-- [Header](header)
-- [Body](body)
-- [Protocol](protocol)
-- [Request ID](request_id)
-- [Cookie](cookie)
-- [Authorization](authorization)
-- [Proxy](proxy)
-- [Redirection](redirect)
 - [History](history)
 - [Collection](collection)
-- [Settings](settings)
-- [Metrics](metrics)
-- [cURL](curl)
